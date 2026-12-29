@@ -30,7 +30,7 @@ The share with ₹50 lakh or more is measured separately.
 - ₹4 per user is the best case. At ₹40, the same budget gets about 10,000 users.
 
 ## Full deck
-[View the presentation](GrowthCatalyst WealthNest Deck v2.pdf)
+[View the presentation](GrowthCatalyst%20WealthNest%20Deck%20v2.pdf)
 
 ## Author
 Nishtha Jain
